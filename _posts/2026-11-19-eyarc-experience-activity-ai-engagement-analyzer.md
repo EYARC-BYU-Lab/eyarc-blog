@@ -21,6 +21,9 @@ tag_level:
 tag_tools:
   - AI
   - GenAI
+tag_custom:
+  - Class AI
+tag_topic: []
 ---
 Paste a real conversation you had with a generative AI (GenAI) tool like Claude, ChatGPT, or Gemini to see how you actually worked with it. The analyzer classifies each of your prompts into one of the eight modes of the AI Engagement Model, shows which tiers you used, tracks how your engagement shifted across the conversation, and suggests ways you could engage differently when a task calls for deeper thinking. Your transcript is never stored; only the report it produces is retained.
 
