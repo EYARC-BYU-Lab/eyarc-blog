@@ -11,6 +11,8 @@ tag_tools:
   - GenAI
 tag_custom:
   - Research
+  - Class AI
+tag_topic: []
 ---
 This case introduces you to the fundamentals of conducting tax research and preparing tax memos. Tax research memos typically outline the facts, issues, conclusions, and analysis of a particular tax situation. In Part 1, you will learn how to prepare the facts and issues sections of a tax memo for your client, Sarah Johnson. You will also become familiar with authoritative tax sources and how to cite them.
 
