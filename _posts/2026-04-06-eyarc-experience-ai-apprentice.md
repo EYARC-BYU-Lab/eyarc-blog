@@ -3,24 +3,26 @@ layout: post
 title: "EYARC Experience: AI Apprentice"
 date: 2026-04-06
 published: true
-
 tag_class:
-  - 'Class AIS'
-  - 'Class Audit'
-  - 'Class Business'
-  - 'Class Cybersecurity'
-  - 'Class Data Analytics'
-  - 'Class Financial'
-  - 'Class Forensics'
-  - 'Class Management'
-  - 'Class Sustainability'
-  - 'Class Tax'
+  - Class AIS
+  - Class Audit
+  - Class Business
+  - Class Cybersecurity
+  - Class Data Analytics
+  - Class Financial
+  - Class Forensics
+  - Class Management
+  - Class Sustainability
+  - Class Tax
 tag_level:
-  - 'Level Advanced'
-  - 'Level Beginner'
-  - 'Level Intermediate'
+  - Level Advanced
+  - Level Beginner
+  - Level Intermediate
 tag_tools:
   - AI
+tag_custom:
+  - Class AI
+tag_topic: []
 ---
 Research in cognitive science and education has shown that teaching others improves your ability to retain and understand information more effectively than passive studying. This assignment builds on that principle by asking you to mentor your own AI Apprentice well enough for it to pass a quiz. Your task is to read the provided material carefully and guide your AI Apprentice toward mastering the following learning objectives:
 
