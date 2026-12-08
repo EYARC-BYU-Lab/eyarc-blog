@@ -12,6 +12,9 @@ tag_level:
 tag_tools:
   - AI
   - GenAI
+tag_custom:
+  - Class AI
+tag_topic: []
 ---
 This assignment introduces you to the Eight Modes Framework as found within the AI Engagement Model, a research-based framework for using GenAI deliberately and effectively. Rather than treating one approach to AI as universally the best, the model helps you determine the level of engagement that is most appropriate for a given task, both to improve your outputs and to strengthen your critical thinking. You'll explore three tiers of engagement, Passivity, Partnership, and Agency, and examine the risks that arise when GenAI is used without sufficient evaluation or independent thinking, including automation bias and the illusion of understanding. Through instruction, interactive examples, and analysis of your own AI conversations, you'll learn to assess the demands of different tasks, select an appropriate engagement mode, and apply prompting strategies that support that choice. By the end of the assignment, you'll start to develop the skill of matching your level of engagement with GenAI to what a task requires.
 
