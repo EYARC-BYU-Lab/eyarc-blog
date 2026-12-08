@@ -1,19 +1,21 @@
 ---
 layout: post
-title: 'EYARC Experience: Intro To GenAI'
+title: "EYARC Experience: Intro To GenAI"
 date: 2025-01-02
 published: true
 tag_class:
-  - 'Class AIS'
-  - 'Class Data Analytics'
+  - Class AIS
+  - Class Data Analytics
 tag_level:
-  - 'Level Beginner'
+  - Level Beginner
 tag_tools:
   - AI
   - ChatGPT
   - GenAI
+tag_custom:
+  - Class AI
+tag_topic: []
 ---
-
 Understanding generative AI (GenAI) is crucial for modern accounting practices. AI technologies are rapidly transforming the processing, analysis, and reporting of financial data. According to the Big 4 accounting firm EY, “75% of wealth and asset managers are already building or mobilizing GenAI teams” (EY). Incorporating AI allows accounting professionals to enhance efficiency, reduce errors, and gain deeper insights into financial data. This assignment aims to give you a foundational knowledge of generative AI and its applications in accounting.
 
 Required: To complete this assignment, students will need to create a free OpenAI account to access ChatGPT.
