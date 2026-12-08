@@ -1,18 +1,20 @@
 ---
 layout: post
-title: 'Artificial Intelligence: Taxing Questions, AI-Powered Answers Case'
+title: "Artificial Intelligence: Taxing Questions, AI-Powered Answers Case"
 date: 2023-12-26
 published: true
 tag_class:
-  - 'Class Data Analytics'
-  - 'Class Tax'
+  - Class Data Analytics
+  - Class Tax
 tag_level:
-  - 'Level Beginner'
+  - Level Beginner
 tag_tools:
   - AI
   - ChatGPT
+tag_custom:
+  - Class AI
+tag_topic: []
 ---
-
 This case has students practice and experiment with different ways to use an LLM to answer relevant tax questions by delving into four different tax scenarios. Students will deepen their understanding of when these LLM tools are useful, but also become aware of their limitations. Students will experiment and iterate with the prompts they give to the LLM to get a clearer answer. Students will learn that one benefit of using AI is its ability to pull in information they haven’t yet had a chance to learn, be exposed to or did not consider.
 
 Students are asked to prepare a memo, with or without the use of AI, describing what they learned about tax research using these AI tools.
