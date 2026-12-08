@@ -1,23 +1,24 @@
 ---
 layout: post
-title: 'Ethical use of generative AI'
+title: Ethical use of generative AI
 date: 2024-07-15
 published: true
 tag_topic:
-  - 'Ethics Mindset'
+  - Ethics Mindset
 tag_class:
-  - 'Class AIS'
-  - 'Class Audit'
-  - 'Class Data Analytics'
-  - 'Class Financial'
-  - 'Class Managerial'
+  - Class AIS
+  - Class Audit
+  - Class Data Analytics
+  - Class Financial
+  - Class Managerial
 tag_level:
-  - 'Level Intermediate'
+  - Level Intermediate
 tag_tools:
   - AI
   - ChatGPT
+tag_custom:
+  - Class AI
 ---
-
 This two-part case guides students through the exploration of generative AI technology while emphasizing the importance of using it ethically. The case has students complete a critical analysis of generative AI’s potential uses in various accounting domains and consider strategies for its ethical implementation.
 
 The case:
