@@ -11,6 +11,8 @@ tag_tools:
   - GenAI
 tag_custom:
   - Research
+  - Class AI
+tag_topic: []
 ---
 This two-part assignment introduces you to the fundamentals of conducting tax research and preparing a tax memo. Tax research memos generally outline the facts, issues, conclusions, and analysis of a tax case. In Part 1, if you were assigned, you practiced writing the facts and issues for Sarah Johnson's case, and how to navigate and cite authorities. You will now complete Part 2 by learning how to write the conclusion and analysis sections and complete a final draft of Sarah Johnson's tax memo.
 
