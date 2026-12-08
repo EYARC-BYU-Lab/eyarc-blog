@@ -1,18 +1,20 @@
 ---
 layout: post
-title: 'EYARC Experience: Prompt Engineering 2'
+title: "EYARC Experience: Prompt Engineering 2"
 date: 2025-11-18
 published: true
 tag_class:
-  - 'Class AIS'
-  - 'Class Data Analytics'
+  - Class AIS
+  - Class Data Analytics
 tag_level:
-  - 'Level Intermediate'
+  - Level Intermediate
 tag_tools:
   - AI
   - GenAI
+tag_custom:
+  - Class AI
+tag_topic: []
 ---
-
 In this assignment, you’ll build on the foundations learned in the EYARC Experience Prompt engineering 1 assignment. You’ll learn advanced prompting techniques, explore how to prompt reasoning models, and create effective system prompts. You’ll also get hands-on practice evaluating generative AI (GenAI) prompts and outputs — a key skill for using artificial intelligence (AI) responsibly and effectively.
 
 **Learning objectives**
